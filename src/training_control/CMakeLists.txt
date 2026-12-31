@@ -1,0 +1,22 @@
+cmake_minimum_required(VERSION 3.16)
+project(training_control)
+
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(rclcpp_action REQUIRED)
+find_package(control_msgs REQUIRED)
+find_package(sensor_msgs REQUIRED)
+find_package(std_msgs REQUIRED)
+find_package(std_srvs REQUIRED)
+find_package(trajectory_msgs REQUIRED)
+
+add_executable(state_probe src/state_probe.cpp)
+ament_target_dependencies(state_probe rclcpp std_msgs)
+add_executable(pickup src/pickup.cpp)
+ament_target_dependencies(pickup rclcpp rclcpp_action control_msgs sensor_msgs std_msgs std_srvs trajectory_msgs)
+target_compile_features(state_probe PRIVATE cxx_std_17)
+target_compile_features(pickup PRIVATE cxx_std_17)
+
+install(TARGETS state_probe pickup DESTINATION lib/${PROJECT_NAME})
+install(DIRECTORY config launch urdf DESTINATION share/${PROJECT_NAME})
+ament_package()

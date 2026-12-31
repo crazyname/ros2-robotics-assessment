@@ -1,0 +1,3 @@
+[INFO] [1797156179.124488474] [pickup]: Trajectory and joint feedback confirmed: approach
+[INFO] [1797156180.125578496] [pickup]: Trajectory and joint feedback confirmed: contact
+[INFO] [1797156181.526576420] [pickup]: Trajectory and joint feedback confirmed: lift

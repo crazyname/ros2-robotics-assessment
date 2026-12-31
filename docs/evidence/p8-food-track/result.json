@@ -1,0 +1,14 @@
+{
+  "settled_in_window": true,
+  "run": "906221618197",
+  "zero_stamp": 49.166,
+  "outcome": "aligned and stopped",
+  "class": "food",
+  "goal": [
+    0.445,
+    0.0
+  ],
+  "tolerance": 0.01,
+  "x": 0.45455257518398096,
+  "y": 1.0607366301901289e-05
+}

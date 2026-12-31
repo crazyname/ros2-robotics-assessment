@@ -1,0 +1,61 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 42; 45; 48
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Localization map
+      Enabled: true
+      Topic:
+        Value: /map
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Marker Scale: 0.15
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Raw 3D (toggle)
+      Enabled: false
+      Topic:
+        Value: /training/lidar/points
+        Reliability Policy: Best Effort
+      Size (Pixels): 2
+      Style: Points
+      Color Transformer: AxisColor
+    - Class: rviz_default_plugins/LaserScan
+      Name: Obstacles including low bars
+      Enabled: true
+      Topic:
+        Value: /training/lidar/scan
+        Reliability Policy: Best Effort
+      Color Transformer: FlatColor
+      Color: 255; 152; 0
+      Style: Points
+      Size (Pixels): 5
+    - Class: rviz_default_plugins/LaserScan
+      Name: Wall band for AMCL
+      Enabled: true
+      Topic:
+        Value: /training/lidar/walls
+        Reliability Policy: Best Effort
+      Color Transformer: FlatColor
+      Color: 0; 220; 215
+      Style: Points
+      Size (Pixels): 3
+    - Class: rviz_default_plugins/Pose
+      Name: Accepted fixes
+      Enabled: true
+      Topic:
+        Value: /training/localization/pose
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Scale: 110
+      X: 2.5
+      Y: 0

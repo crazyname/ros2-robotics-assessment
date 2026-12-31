@@ -1,0 +1,167 @@
+{
+  "training": {
+    "data": "vision/dataset-v2/data.yaml",
+    "output": "vision/runs/formal",
+    "model": "yolo26n.pt",
+    "device": "0",
+    "epochs": 35,
+    "imgsz": 640,
+    "batch": 12,
+    "seed": 7,
+    "smoke": false
+  },
+  "dataset": {
+    "labels": {
+      "train": {
+        "food": 144,
+        "tool": 139,
+        "instrument": 134,
+        "medicine": 126
+      },
+      "val": {
+        "food": 63,
+        "tool": 69,
+        "instrument": 74,
+        "medicine": 76
+      },
+      "test": {
+        "food": 82,
+        "tool": 63,
+        "instrument": 64,
+        "medicine": 65
+      }
+    },
+    "negative_frames": {
+      "train": 7,
+      "val": 1,
+      "test": 1
+    },
+    "routes": 65
+  },
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "ultralytics": "8.4.0",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "initial_weights_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "validation": {
+    "aggregate": {
+      "metrics/precision(B)": 0.9412753302197193,
+      "metrics/recall(B)": 0.7635997737397134,
+      "metrics/mAP50(B)": 0.9147728444982051,
+      "metrics/mAP50-95(B)": 0.8919475228710576,
+      "fitness": 0.8919475228710576
+    },
+    "classes": {
+      "food": {
+        "precision": 0.9252198638904685,
+        "recall": 0.785631946248099,
+        "map50": 0.9287130968631565,
+        "map50_95": 0.9068333721823685
+      },
+      "tool": {
+        "precision": 0.9158461076470344,
+        "recall": 0.7886818002043539,
+        "map50": 0.9182880691099409,
+        "map50_95": 0.8991477511108018
+      },
+      "instrument": {
+        "precision": 0.9430440097778793,
+        "recall": 0.7432432432432432,
+        "map50": 0.8962494864289899,
+        "map50_95": 0.8664894381717915
+      },
+      "medicine": {
+        "precision": 0.9809913395634952,
+        "recall": 0.7368421052631579,
+        "map50": 0.9158407255907328,
+        "map50_95": 0.8953195300192689
+      }
+    },
+    "ms_per_image": {
+      "preprocess": 0.5223898980739692,
+      "inference": 1.37380672327991,
+      "loss": 0.00026351457545918064,
+      "postprocess": 0.13821699998586764
+    }
+  },
+  "validation_operating_confidence": 0.3253253253253253,
+  "weights_sha256": "4fa268fa84f177c60aa47adce9bbee1e37855fec5d2565cfcc3a934288209743",
+  "frozen_test": {
+    "aggregate": {
+      "metrics/precision(B)": 0.9065233104433674,
+      "metrics/recall(B)": 0.7512464979172202,
+      "metrics/mAP50(B)": 0.9071552429870802,
+      "metrics/mAP50-95(B)": 0.8866759329854006,
+      "fitness": 0.8866759329854006
+    },
+    "classes": {
+      "food": {
+        "precision": 0.9213441331513467,
+        "recall": 0.7142915728444629,
+        "map50": 0.901857744849468,
+        "map50_95": 0.8850059312584417
+      },
+      "tool": {
+        "precision": 0.843670772582483,
+        "recall": 0.7710327586555358,
+        "map50": 0.874122935547835,
+        "map50_95": 0.8503611911325436
+      },
+      "instrument": {
+        "precision": 0.9412076663122616,
+        "recall": 0.7504308909381129,
+        "map50": 0.9218131133879491,
+        "map50_95": 0.9000800443591233
+      },
+      "medicine": {
+        "precision": 0.9198706697273782,
+        "recall": 0.7692307692307693,
+        "map50": 0.9308271781630686,
+        "map50_95": 0.9112565651914941
+      }
+    },
+    "ms_per_image": {
+      "preprocess": 0.5896728682450996,
+      "inference": 1.3950695072708186,
+      "loss": 0.0003092926884319906,
+      "postprocess": 0.1828462585186438
+    }
+  },
+  "frozen_operating_point": {
+    "confidence": 0.3253253253253253,
+    "match_iou": 0.5,
+    "classes": {
+      "food": {
+        "expected": 82,
+        "matched": 59,
+        "false_positive": 9,
+        "near": 33,
+        "near_missed": 0
+      },
+      "tool": {
+        "expected": 63,
+        "matched": 49,
+        "false_positive": 7,
+        "near": 35,
+        "near_missed": 0
+      },
+      "instrument": {
+        "expected": 64,
+        "matched": 49,
+        "false_positive": 3,
+        "near": 33,
+        "near_missed": 2
+      },
+      "medicine": {
+        "expected": 65,
+        "matched": 53,
+        "false_positive": 6,
+        "near": 29,
+        "near_missed": 2
+      }
+    },
+    "saved_errors": 12
+  },
+  "original_weights_sha256": "01bb4f97dea9435b88f034781d60a32d7c81a0ab2e578b84bdd244093fa8e70d"
+}

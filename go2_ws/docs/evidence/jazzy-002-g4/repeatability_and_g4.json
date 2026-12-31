@@ -1,0 +1,354 @@
+{
+  "scope": "MuJoCo headless simulation",
+  "dt_s": 0.002,
+  "python": "3.12.3",
+  "mujoco": "3.3.7",
+  "numpy": "1.26.4",
+  "repeatability": {
+    "empty": {
+      "trials": [
+        {
+          "trial": 1,
+          "metrics": {
+            "forward_displacement_m": 0.6229377436479157,
+            "lateral_displacement_m": 0.009744010012065579,
+            "roll_rms_rad": 0.01848543448221227,
+            "pitch_rms_rad": 0.023904046285373896,
+            "joint_tracking_rms_rad": 0.06944808729826696,
+            "drop_cmd_end_speed_mps": 0.00019427897923766867
+          },
+          "checks": {
+            "enable": true,
+            "stand_rise": true,
+            "stand_four_feet": true,
+            "forward_distance": true,
+            "deadman_zero": true,
+            "hold_stable": true,
+            "no_fall": true,
+            "torque_clipped": true,
+            "foot_swing_observed": true,
+            "reset_ready": true,
+            "drop_cmd_stable": true
+          },
+          "pass": true
+        },
+        {
+          "trial": 2,
+          "metrics": {
+            "forward_displacement_m": 0.6229377436479157,
+            "lateral_displacement_m": 0.009744010012065579,
+            "roll_rms_rad": 0.01848543448221227,
+            "pitch_rms_rad": 0.023904046285373896,
+            "joint_tracking_rms_rad": 0.06944808729826696,
+            "drop_cmd_end_speed_mps": 0.00019427897923766867
+          },
+          "checks": {
+            "enable": true,
+            "stand_rise": true,
+            "stand_four_feet": true,
+            "forward_distance": true,
+            "deadman_zero": true,
+            "hold_stable": true,
+            "no_fall": true,
+            "torque_clipped": true,
+            "foot_swing_observed": true,
+            "reset_ready": true,
+            "drop_cmd_stable": true
+          },
+          "pass": true
+        },
+        {
+          "trial": 3,
+          "metrics": {
+            "forward_displacement_m": 0.6229377436479157,
+            "lateral_displacement_m": 0.009744010012065579,
+            "roll_rms_rad": 0.01848543448221227,
+            "pitch_rms_rad": 0.023904046285373896,
+            "joint_tracking_rms_rad": 0.06944808729826696,
+            "drop_cmd_end_speed_mps": 0.00019427897923766867
+          },
+          "checks": {
+            "enable": true,
+            "stand_rise": true,
+            "stand_four_feet": true,
+            "forward_distance": true,
+            "deadman_zero": true,
+            "hold_stable": true,
+            "no_fall": true,
+            "torque_clipped": true,
+            "foot_swing_observed": true,
+            "reset_ready": true,
+            "drop_cmd_stable": true
+          },
+          "pass": true
+        }
+      ],
+      "statistics": {
+        "forward_displacement_m": {
+          "mean": 0.6229377436479157,
+          "worst": 0.6229377436479157,
+          "min": 0.6229377436479157,
+          "max": 0.6229377436479157
+        },
+        "lateral_displacement_m": {
+          "mean": 0.009744010012065579,
+          "worst": 0.009744010012065579,
+          "min": 0.009744010012065579,
+          "max": 0.009744010012065579
+        },
+        "roll_rms_rad": {
+          "mean": 0.01848543448221227,
+          "worst": 0.01848543448221227,
+          "min": 0.01848543448221227,
+          "max": 0.01848543448221227
+        },
+        "pitch_rms_rad": {
+          "mean": 0.023904046285373896,
+          "worst": 0.023904046285373896,
+          "min": 0.023904046285373896,
+          "max": 0.023904046285373896
+        },
+        "joint_tracking_rms_rad": {
+          "mean": 0.06944808729826696,
+          "worst": 0.06944808729826696,
+          "min": 0.06944808729826696,
+          "max": 0.06944808729826696
+        },
+        "drop_cmd_end_speed_mps": {
+          "mean": 0.00019427897923766867,
+          "worst": 0.00019427897923766867,
+          "min": 0.00019427897923766867,
+          "max": 0.00019427897923766867
+        }
+      },
+      "pass": true
+    },
+    "loaded": {
+      "trials": [
+        {
+          "trial": 1,
+          "metrics": {
+            "forward_displacement_m": 0.617966768916506,
+            "lateral_displacement_m": 0.028754491487972614,
+            "roll_rms_rad": 0.019625264810914568,
+            "pitch_rms_rad": 0.024529894776051813,
+            "joint_tracking_rms_rad": 0.06972150819782114,
+            "drop_cmd_end_speed_mps": 0.00020010178601869534,
+            "release_landing_error_m": 0.025554132792098182
+          },
+          "checks": {
+            "enable": true,
+            "stand_rise": true,
+            "stand_four_feet": true,
+            "forward_distance": true,
+            "deadman_zero": true,
+            "hold_stable": true,
+            "payload_over_target_before_release": true,
+            "release_at_stop": true,
+            "payload_detached": true,
+            "payload_on_ground": true,
+            "payload_in_target": true,
+            "no_fall": true,
+            "torque_clipped": true,
+            "foot_swing_observed": true,
+            "physical_attachment": true,
+            "reset_ready": true,
+            "drop_cmd_stable": true
+          },
+          "pass": true
+        },
+        {
+          "trial": 2,
+          "metrics": {
+            "forward_displacement_m": 0.617966768916506,
+            "lateral_displacement_m": 0.028754491487972614,
+            "roll_rms_rad": 0.019625264810914568,
+            "pitch_rms_rad": 0.024529894776051813,
+            "joint_tracking_rms_rad": 0.06972150819782114,
+            "drop_cmd_end_speed_mps": 0.00020010178601869534,
+            "release_landing_error_m": 0.025554132792098182
+          },
+          "checks": {
+            "enable": true,
+            "stand_rise": true,
+            "stand_four_feet": true,
+            "forward_distance": true,
+            "deadman_zero": true,
+            "hold_stable": true,
+            "payload_over_target_before_release": true,
+            "release_at_stop": true,
+            "payload_detached": true,
+            "payload_on_ground": true,
+            "payload_in_target": true,
+            "no_fall": true,
+            "torque_clipped": true,
+            "foot_swing_observed": true,
+            "physical_attachment": true,
+            "reset_ready": true,
+            "drop_cmd_stable": true
+          },
+          "pass": true
+        },
+        {
+          "trial": 3,
+          "metrics": {
+            "forward_displacement_m": 0.617966768916506,
+            "lateral_displacement_m": 0.028754491487972614,
+            "roll_rms_rad": 0.019625264810914568,
+            "pitch_rms_rad": 0.024529894776051813,
+            "joint_tracking_rms_rad": 0.06972150819782114,
+            "drop_cmd_end_speed_mps": 0.00020010178601869534,
+            "release_landing_error_m": 0.025554132792098182
+          },
+          "checks": {
+            "enable": true,
+            "stand_rise": true,
+            "stand_four_feet": true,
+            "forward_distance": true,
+            "deadman_zero": true,
+            "hold_stable": true,
+            "payload_over_target_before_release": true,
+            "release_at_stop": true,
+            "payload_detached": true,
+            "payload_on_ground": true,
+            "payload_in_target": true,
+            "no_fall": true,
+            "torque_clipped": true,
+            "foot_swing_observed": true,
+            "physical_attachment": true,
+            "reset_ready": true,
+            "drop_cmd_stable": true
+          },
+          "pass": true
+        }
+      ],
+      "statistics": {
+        "forward_displacement_m": {
+          "mean": 0.617966768916506,
+          "worst": 0.617966768916506,
+          "min": 0.617966768916506,
+          "max": 0.617966768916506
+        },
+        "lateral_displacement_m": {
+          "mean": 0.028754491487972614,
+          "worst": 0.028754491487972614,
+          "min": 0.028754491487972614,
+          "max": 0.028754491487972614
+        },
+        "roll_rms_rad": {
+          "mean": 0.019625264810914568,
+          "worst": 0.019625264810914568,
+          "min": 0.019625264810914568,
+          "max": 0.019625264810914568
+        },
+        "pitch_rms_rad": {
+          "mean": 0.024529894776051813,
+          "worst": 0.024529894776051813,
+          "min": 0.024529894776051813,
+          "max": 0.024529894776051813
+        },
+        "joint_tracking_rms_rad": {
+          "mean": 0.06972150819782114,
+          "worst": 0.06972150819782114,
+          "min": 0.06972150819782114,
+          "max": 0.06972150819782114
+        },
+        "drop_cmd_end_speed_mps": {
+          "mean": 0.00020010178601869534,
+          "worst": 0.00020010178601869534,
+          "min": 0.00020010178601869534,
+          "max": 0.00020010178601869534
+        },
+        "release_landing_error_m": {
+          "mean": 0.025554132792098182,
+          "worst": 0.025554132792098182,
+          "min": 0.025554132792098182,
+          "max": 0.025554132792098182
+        }
+      },
+      "pass": true
+    }
+  },
+  "g4": {
+    "release": {
+      "checks": {
+        "disabled": {
+          "accepted": false,
+          "message": "release requires stable stopped stance",
+          "attached": true,
+          "pass": true
+        },
+        "before_stand_ready": {
+          "accepted": false,
+          "message": "release requires stable stopped stance",
+          "attached": true,
+          "pass": true
+        },
+        "pending_motion": {
+          "accepted": false,
+          "message": "release requires stable stopped stance",
+          "attached": true,
+          "pass": true
+        },
+        "moving": {
+          "accepted": false,
+          "message": "release requires stable stopped stance",
+          "attached": true,
+          "pass": true,
+          "filtered": [
+            0.13,
+            0.0
+          ],
+          "speed_mps": 0.2548043328781899
+        }
+      },
+      "pass": true
+    },
+    "invalid_twist": {
+      "checks": {
+        "linear_y": true,
+        "linear_z": true,
+        "angular_x": true,
+        "angular_y": true,
+        "nan_linear_x": true,
+        "inf_angular_z": true,
+        "nan_linear_y": true
+      },
+      "pass": true
+    },
+    "watchdog": {
+      "checks": {
+        "started_moving": true,
+        "deadline": true,
+        "rate_limited": true,
+        "stopped": true,
+        "stable_and_attached": true
+      },
+      "timeout_age_s": 0.4019999999999557,
+      "end_speed_mps": 0.00014168375803055508,
+      "max_vx_filter_step_mps": 0.001800000000000003,
+      "pass": true
+    },
+    "fault_reset": {
+      "checks": {
+        "fall_latched_with_old_command": true,
+        "rearm_rejected_before_reset": true,
+        "release_rejected_while_faulted": true,
+        "reset_clears_latch_and_commands": true,
+        "rearm_succeeds": true,
+        "stood_without_stale_command": true,
+        "walked_after_reset": true
+      },
+      "injected_roll_torque_nm": 200.0,
+      "fault": "fallen; reset required",
+      "fault_rpy_rad": [
+        0.7387763105961304,
+        -0.017197368313726476,
+        0.008727138772572546
+      ],
+      "forward_after_reset_m": 0.6179924100963503,
+      "pass": true
+    }
+  },
+  "pass": true
+}

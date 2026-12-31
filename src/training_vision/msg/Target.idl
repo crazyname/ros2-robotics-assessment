@@ -1,0 +1,23 @@
+#include "geometry_msgs/msg/Point.idl"
+#include "std_msgs/msg/Header.idl"
+
+module training_vision {
+  module msg {
+    module Target_Constants {
+      const uint8 FAULT = 0;
+      const uint8 NO_TARGET = 1;
+      const uint8 VALID = 2;
+    };
+
+    struct Target {
+      @verbatim (language="comment", text="Time of the RGB observation and frame of position.")
+      std_msgs::msg::Header header;
+      uint8 state;
+      string target_class;
+      float confidence;
+      boolean forward_clear;
+      geometry_msgs::msg::Point position;
+      string reason;
+    };
+  };
+};

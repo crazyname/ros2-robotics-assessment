@@ -1,0 +1,1003 @@
+{
+  "scope": "stock_continuous_four_item_delivery",
+  "target_class": "medicine",
+  "mission_complete": true,
+  "navigation": true,
+  "visual_lock": true,
+  "speed_profile": "p3",
+  "passive_amcl_omni": true,
+  "passive_odom_opt_in": true,
+  "passive_odom_ready": true,
+  "seed": 7,
+  "bar_gap": 1.0,
+  "rack_target_found": true,
+  "rack_search_complete": true,
+  "absolute_perpendicular_verified": false,
+  "pickup_authorized": true,
+  "mission_start_sim_ns": 8920000000,
+  "rack_first_view_observed": true,
+  "rack_alternate_authorized": false,
+  "wall_guidance": true,
+  "view_pose": [
+    0.5782224297865913,
+    -1.4991367020965976,
+    -0.000817109064824791
+  ],
+  "view_stamp": 1687100000000,
+  "stop": {
+    "command_ns": 1686856000000,
+    "command_rx_ns": 159409288499407,
+    "limited_ns": 1686860000000,
+    "limited_rx_ns": 159409289321777,
+    "first_still_ns": 1686880000000,
+    "confirmed_ns": 1687040000000,
+    "confirmed_rx_ns": 159409469192349,
+    "samples": 9
+  },
+  "item_records": [
+    {
+      "index": 0,
+      "category": "tool",
+      "bay_y": 0.5,
+      "release_sim_ns": 358620000000,
+      "speed_profile": "p3",
+      "phase_sim_ns": {
+        "search_observe": 89222000000,
+        "dock_pick": 51900000000,
+        "carry": 203092000000,
+        "place_stow": 12366000000,
+        "withdrawal": 11934000000,
+        "return": 184100000000
+      },
+      "carry_segments": [
+        {
+          "segment": 0,
+          "kind": "turn",
+          "minimum_gap_m": 0.41125359104488884,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 10300000000,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 1,
+          "kind": "drive",
+          "minimum_gap_m": 0.14369428495404257,
+          "v_cap": 0.06,
+          "drive_sim_ns": 11794000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 2,
+          "kind": "arc",
+          "minimum_gap_m": 0.1051181764066711,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 11898000000,
+          "center": [
+            1.7640797793149214,
+            0.32000000000000006
+          ],
+          "radius": 0.32,
+          "direction": 1,
+          "start_angle": -2.255702480284878,
+          "end_angle": -1.5707963267948966
+        },
+        {
+          "segment": 3,
+          "kind": "drive",
+          "minimum_gap_m": 0.07574170574348937,
+          "v_cap": 0.04,
+          "drive_sim_ns": 90326000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 4,
+          "kind": "turn",
+          "minimum_gap_m": 0.18080386973862977,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 29686000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "arc_geometry_or_rail"
+        },
+        {
+          "segment": 5,
+          "kind": "drive",
+          "minimum_gap_m": 0.21179037852059787,
+          "v_cap": 0.06,
+          "drive_sim_ns": 10200000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 6,
+          "kind": "arc",
+          "minimum_gap_m": 0.22721280864475507,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 31590000000,
+          "center": [
+            4.474993923542597,
+            0.11319467663426604
+          ],
+          "radius": 0.32,
+          "direction": -1,
+          "start_angle": 2.8875914025488116,
+          "end_angle": 1.6922090993044692
+        },
+        {
+          "segment": 7,
+          "kind": "drive",
+          "minimum_gap_m": 0.31916338928962756,
+          "v_cap": 0.06,
+          "drive_sim_ns": 3498000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 8,
+          "kind": "turn",
+          "minimum_gap_m": 0.4717465443610358,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 2700000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        }
+      ],
+      "return_segments": [
+        {
+          "segment": 0,
+          "kind": "turn",
+          "minimum_gap_m": 0.09599439499497808,
+          "v_cap": 0.055,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 31082000000,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 1,
+          "kind": "drive",
+          "minimum_gap_m": 0.09874419717876036,
+          "v_cap": 0.075,
+          "drive_sim_ns": 4898000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 2,
+          "kind": "arc",
+          "minimum_gap_m": 0.12166935698061378,
+          "v_cap": 0.075,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 15742000000,
+          "center": [
+            3.9707183979835103,
+            0.19999999999999998
+          ],
+          "radius": 0.2,
+          "direction": -1,
+          "start_angle": -0.2883997890821177,
+          "end_angle": -1.5707963267948966
+        },
+        {
+          "segment": 3,
+          "kind": "drive",
+          "minimum_gap_m": 0.1780008183920921,
+          "v_cap": 0.075,
+          "drive_sim_ns": 83780000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 4,
+          "kind": "arc",
+          "minimum_gap_m": 0.08532004766835895,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 20900000000,
+          "center": [
+            0.8400000000000001,
+            -0.20000000000000004
+          ],
+          "radius": 0.2,
+          "direction": 1,
+          "start_angle": 1.5707963267948966,
+          "end_angle": 3.141592653589793
+        },
+        {
+          "segment": 5,
+          "kind": "drive",
+          "minimum_gap_m": 0.3380000000000001,
+          "v_cap": 0.075,
+          "drive_sim_ns": 5000000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 6,
+          "kind": "turn",
+          "minimum_gap_m": 0.12204247580603482,
+          "v_cap": 0.055,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 18898000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "short_tangent"
+        },
+        {
+          "segment": 7,
+          "kind": "drive",
+          "minimum_gap_m": 0.16304687499999998,
+          "v_cap": 0.075,
+          "drive_sim_ns": 2800000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "category": "instrument",
+      "bay_y": -0.5,
+      "release_sim_ns": 825040000000,
+      "speed_profile": "p3",
+      "phase_sim_ns": {
+        "search_observe": 1104000000,
+        "dock_pick": 54022000000,
+        "carry": 202884000000,
+        "place_stow": 12400000000,
+        "withdrawal": 11900000000,
+        "return": 197298000000
+      },
+      "carry_segments": [
+        {
+          "segment": 0,
+          "kind": "turn",
+          "minimum_gap_m": 0.4105895735952547,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 10198000000,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 1,
+          "kind": "drive",
+          "minimum_gap_m": 0.1437980159609399,
+          "v_cap": 0.06,
+          "drive_sim_ns": 11796000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 2,
+          "kind": "arc",
+          "minimum_gap_m": 0.1052914261916383,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 11896000000,
+          "center": [
+            1.7637555068856772,
+            -0.32000000000000006
+          ],
+          "radius": 0.32,
+          "direction": -1,
+          "start_angle": 2.2539037341448656,
+          "end_angle": 1.5707963267948966
+        },
+        {
+          "segment": 3,
+          "kind": "drive",
+          "minimum_gap_m": 0.07574143000162778,
+          "v_cap": 0.04,
+          "drive_sim_ns": 90368000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 4,
+          "kind": "turn",
+          "minimum_gap_m": 0.11803939419259175,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 29734000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "arc_geometry_or_rail"
+        },
+        {
+          "segment": 5,
+          "kind": "drive",
+          "minimum_gap_m": 0.21180625264857125,
+          "v_cap": 0.06,
+          "drive_sim_ns": 10198000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 6,
+          "kind": "arc",
+          "minimum_gap_m": 0.22710644426464846,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 31594000000,
+          "center": [
+            4.4750659713561785,
+            -0.11360600238433782
+          ],
+          "radius": 0.32,
+          "direction": 1,
+          "start_angle": -2.8877591643261598,
+          "end_angle": -1.6927712957451895
+        },
+        {
+          "segment": 7,
+          "kind": "drive",
+          "minimum_gap_m": 0.3190140549482961,
+          "v_cap": 0.06,
+          "drive_sim_ns": 3400000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 8,
+          "kind": "turn",
+          "minimum_gap_m": 0.4255024144816197,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 2600000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        }
+      ],
+      "return_segments": [
+        {
+          "segment": 0,
+          "kind": "turn",
+          "minimum_gap_m": 0.09602725224227869,
+          "v_cap": 0.055,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 31090000000,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 1,
+          "kind": "drive",
+          "minimum_gap_m": 0.09874740035668302,
+          "v_cap": 0.075,
+          "drive_sim_ns": 4898000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 2,
+          "kind": "arc",
+          "minimum_gap_m": 0.12168433449558541,
+          "v_cap": 0.075,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 15800000000,
+          "center": [
+            3.9707032135034246,
+            -0.2
+          ],
+          "radius": 0.2,
+          "direction": 1,
+          "start_angle": 0.2883022764978107,
+          "end_angle": 1.5707963267948966
+        },
+        {
+          "segment": 3,
+          "kind": "drive",
+          "minimum_gap_m": 0.17800082808843956,
+          "v_cap": 0.075,
+          "drive_sim_ns": 83786000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 4,
+          "kind": "arc",
+          "minimum_gap_m": 0.08532004766835895,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 20796000000,
+          "center": [
+            0.84,
+            0.19999999999999998
+          ],
+          "radius": 0.2,
+          "direction": -1,
+          "start_angle": 4.71238898038469,
+          "end_angle": 3.141592653589793
+        },
+        {
+          "segment": 5,
+          "kind": "drive",
+          "minimum_gap_m": 0.3380000000000001,
+          "v_cap": 0.075,
+          "drive_sim_ns": 18338000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 6,
+          "kind": "turn",
+          "minimum_gap_m": 0.12064634572556403,
+          "v_cap": 0.055,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 18790000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "short_tangent"
+        },
+        {
+          "segment": 7,
+          "kind": "drive",
+          "minimum_gap_m": 0.16304687499999998,
+          "v_cap": 0.075,
+          "drive_sim_ns": 2800000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "category": "food",
+      "bay_y": 1.5,
+      "release_sim_ns": 1451340000000,
+      "speed_profile": "p3",
+      "phase_sim_ns": {
+        "search_observe": 782000000,
+        "dock_pick": 56408000000,
+        "carry": 347516000000,
+        "place_stow": 12372000000,
+        "withdrawal": 11924000000,
+        "return": 217012000000
+      },
+      "carry_segments": [
+        {
+          "segment": 0,
+          "kind": "turn",
+          "minimum_gap_m": 0.13667480196688875,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 7494000000,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 1,
+          "kind": "drive",
+          "minimum_gap_m": 0.13667366162639089,
+          "v_cap": 0.06,
+          "drive_sim_ns": 3700000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 2,
+          "kind": "arc",
+          "minimum_gap_m": 0.19838571721069906,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 4900000000,
+          "center": [
+            1.0608099766730548,
+            1.127532985592942
+          ],
+          "radius": 0.32,
+          "direction": -1,
+          "start_angle": 1.0944184391114202,
+          "end_angle": 0.7980557152315002
+        },
+        {
+          "segment": 3,
+          "kind": "drive",
+          "minimum_gap_m": 0.13668660131545862,
+          "v_cap": 0.06,
+          "drive_sim_ns": 6800000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 4,
+          "kind": "arc",
+          "minimum_gap_m": 0.09689354395510721,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 13300000000,
+          "center": [
+            1.7801818329752097,
+            1.32
+          ],
+          "radius": 0.32,
+          "direction": 1,
+          "start_angle": -2.3435369383582927,
+          "end_angle": -1.5707963267948963
+        },
+        {
+          "segment": 5,
+          "kind": "drive",
+          "minimum_gap_m": 0.07574111226554127,
+          "v_cap": 0.04,
+          "drive_sim_ns": 28788000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 6,
+          "kind": "turn",
+          "minimum_gap_m": 0.07784432008930926,
+          "v_cap": 0.04,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 35342000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "rail_band"
+        },
+        {
+          "segment": 7,
+          "kind": "drive",
+          "minimum_gap_m": 0.1757407875637999,
+          "v_cap": 0.06,
+          "drive_sim_ns": 50398000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 8,
+          "kind": "turn",
+          "minimum_gap_m": 0.13001302347311372,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 35298000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "rail_band"
+        },
+        {
+          "segment": 9,
+          "kind": "drive",
+          "minimum_gap_m": 0.11803794801721557,
+          "v_cap": 0.06,
+          "drive_sim_ns": 61768000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 10,
+          "kind": "turn",
+          "minimum_gap_m": 0.07317991209475216,
+          "v_cap": 0.03,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 33540000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "arc_geometry_or_rail"
+        },
+        {
+          "segment": 11,
+          "kind": "drive",
+          "minimum_gap_m": 0.19144034371254398,
+          "v_cap": 0.06,
+          "drive_sim_ns": 36590000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 12,
+          "kind": "arc",
+          "minimum_gap_m": 0.2060172882380536,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 22402000000,
+          "center": [
+            4.51800231850153,
+            1.0177873509590594
+          ],
+          "radius": 0.32,
+          "direction": -1,
+          "start_angle": 3.061232283313148,
+          "end_angle": 1.6922091181772247
+        },
+        {
+          "segment": 13,
+          "kind": "drive",
+          "minimum_gap_m": 0.29547957887894616,
+          "v_cap": 0.06,
+          "drive_sim_ns": 2700000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 14,
+          "kind": "turn",
+          "minimum_gap_m": 0.2954869442747775,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 2596000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        }
+      ],
+      "return_segments": [
+        {
+          "segment": 0,
+          "kind": "turn",
+          "minimum_gap_m": 0.101953414664816,
+          "v_cap": 0.055,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 28912000000,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 1,
+          "kind": "drive",
+          "minimum_gap_m": 0.15513921691472665,
+          "v_cap": 0.075,
+          "drive_sim_ns": 21492000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 2,
+          "kind": "arc",
+          "minimum_gap_m": 0.15329188338331803,
+          "v_cap": 0.075,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 22602000000,
+          "center": [
+            3.9388074708829035,
+            0.20000000000000004
+          ],
+          "radius": 0.2,
+          "direction": -1,
+          "start_angle": -0.09859706453946515,
+          "end_angle": -1.5707963267948968
+        },
+        {
+          "segment": 3,
+          "kind": "drive",
+          "minimum_gap_m": 0.1780007693736238,
+          "v_cap": 0.075,
+          "drive_sim_ns": 82176000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 4,
+          "kind": "arc",
+          "minimum_gap_m": 0.08532004766835895,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 20900000000,
+          "center": [
+            0.8400000000000001,
+            -0.20000000000000004
+          ],
+          "radius": 0.2,
+          "direction": 1,
+          "start_angle": 1.5707963267948966,
+          "end_angle": 3.141592653589793
+        },
+        {
+          "segment": 5,
+          "kind": "drive",
+          "minimum_gap_m": 0.3380000000000001,
+          "v_cap": 0.075,
+          "drive_sim_ns": 18334000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 6,
+          "kind": "turn",
+          "minimum_gap_m": 0.12064634572556403,
+          "v_cap": 0.055,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 18796000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "short_tangent"
+        },
+        {
+          "segment": 7,
+          "kind": "drive",
+          "minimum_gap_m": 0.16304687499999998,
+          "v_cap": 0.075,
+          "drive_sim_ns": 2800000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "category": "medicine",
+      "bay_y": -1.5,
+      "release_sim_ns": 2092440000000,
+      "speed_profile": "p3",
+      "phase_sim_ns": {
+        "search_observe": 794000000,
+        "dock_pick": 51274000000,
+        "carry": 347724000000,
+        "place_stow": 5492000000,
+        "withdrawal": 0,
+        "return": 0
+      },
+      "carry_segments": [
+        {
+          "segment": 0,
+          "kind": "turn",
+          "minimum_gap_m": 0.13687851840571486,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 7494000000,
+          "stop_proof_sim_ns": 300000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 1,
+          "kind": "drive",
+          "minimum_gap_m": 0.1368655685414957,
+          "v_cap": 0.06,
+          "drive_sim_ns": 3700000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 2,
+          "kind": "arc",
+          "minimum_gap_m": 0.19853378655857087,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 4900000000,
+          "center": [
+            1.060939067307304,
+            -1.127407122224549
+          ],
+          "radius": 0.32,
+          "direction": 1,
+          "start_angle": -1.0955206245097695,
+          "end_angle": -0.7980557152315002
+        },
+        {
+          "segment": 3,
+          "kind": "drive",
+          "minimum_gap_m": 0.13668759237623943,
+          "v_cap": 0.06,
+          "drive_sim_ns": 6800000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 4,
+          "kind": "arc",
+          "minimum_gap_m": 0.09689354395510721,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 13400000000,
+          "center": [
+            1.7801818329752097,
+            -1.32
+          ],
+          "radius": 0.32,
+          "direction": -1,
+          "start_angle": 2.3435369383582927,
+          "end_angle": 1.5707963267948963
+        },
+        {
+          "segment": 5,
+          "kind": "drive",
+          "minimum_gap_m": 0.07574111226554127,
+          "v_cap": 0.04,
+          "drive_sim_ns": 28742000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 6,
+          "kind": "turn",
+          "minimum_gap_m": 0.07784432008930926,
+          "v_cap": 0.04,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 35296000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "rail_band"
+        },
+        {
+          "segment": 7,
+          "kind": "drive",
+          "minimum_gap_m": 0.1757407875637999,
+          "v_cap": 0.06,
+          "drive_sim_ns": 50398000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 8,
+          "kind": "turn",
+          "minimum_gap_m": 0.13001302347311372,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 35298000000,
+          "stop_proof_sim_ns": 198000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "rail_band"
+        },
+        {
+          "segment": 9,
+          "kind": "drive",
+          "minimum_gap_m": 0.11803794801721557,
+          "v_cap": 0.06,
+          "drive_sim_ns": 61780000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 10,
+          "kind": "turn",
+          "minimum_gap_m": 0.07317983732161697,
+          "v_cap": 0.03,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 33592000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0,
+          "arc_rejection": "arc_geometry_or_rail"
+        },
+        {
+          "segment": 11,
+          "kind": "drive",
+          "minimum_gap_m": 0.19141260796533546,
+          "v_cap": 0.06,
+          "drive_sim_ns": 36698000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 12,
+          "kind": "arc",
+          "minimum_gap_m": 0.20603714187744354,
+          "v_cap": 0.06,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 0,
+          "arc_sim_ns": 22438000000,
+          "center": [
+            4.5180219209679,
+            -1.0187638607155494
+          ],
+          "radius": 0.32,
+          "direction": 1,
+          "start_angle": -3.061288446667141,
+          "end_angle": -1.6924308114982118
+        },
+        {
+          "segment": 13,
+          "kind": "drive",
+          "minimum_gap_m": 0.294517817765452,
+          "v_cap": 0.06,
+          "drive_sim_ns": 2690000000,
+          "turn_sim_ns": 0,
+          "stop_proof_sim_ns": 202000000,
+          "arc_sim_ns": 0
+        },
+        {
+          "segment": 14,
+          "kind": "turn",
+          "minimum_gap_m": 0.2945103522717721,
+          "v_cap": 0.048,
+          "drive_sim_ns": 0,
+          "turn_sim_ns": 2598000000,
+          "stop_proof_sim_ns": 200000000,
+          "arc_sim_ns": 0
+        }
+      ],
+      "return_segments": []
+    }
+  ],
+  "rack_tool_planar_range_m": 0.7184470464775183,
+  "docked": true,
+  "box_pose": [
+    0.4469048248366571,
+    -0.00027974418517649703,
+    0.017166013469111372
+  ],
+  "dock_stamp": 1727700000000,
+  "lift_confirmed": true,
+  "attachment": [
+    0.0018658179748879955,
+    -0.00028384474052655414,
+    0.007270281811838031,
+    0.017166013469111372
+  ],
+  "rail_crossed": true,
+  "delivery_pose": [
+    4.401268790796423,
+    -1.3491008071441084,
+    -0.0016835496980326136
+  ],
+  "released_pending_audit": true,
+  "delivered_categories": [
+    "tool",
+    "instrument",
+    "food",
+    "medicine"
+  ],
+  "last_release_sim_ns": 2092440000000,
+  "total_sim_elapsed_s": 2083.52
+}

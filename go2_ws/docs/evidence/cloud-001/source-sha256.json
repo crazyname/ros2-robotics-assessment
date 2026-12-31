@@ -1,0 +1,14 @@
+{
+  "go2_b3/go2_b3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "go2_b3/go2_b3/models/LICENSE": "7f9e8f48f45937c852d0a1785ff4bb2ac4e716cba347ba775c71d1d190b33022",
+  "go2_b3/go2_b3/models/README.upstream.md": "6c4270af9d3f1fc34e5c6583ea50bd385d2ac66c97e04a92302d00003846434f",
+  "go2_b3/go2_b3/models/go2.upstream.xml": "4e957079f2e0f2efe4882a92cd1e73f377687119d5b604b24e2ec8268ec69798",
+  "go2_b3/go2_b3/ros_node.py": "f6169ffaceb161b4b04f6f8ec26cf7dabfcf4b52a52147ee33c117e93ecafce6",
+  "go2_b3/go2_b3/ros_smoke.py": "f575db47cb51dc9bf4411e9c7d532c05d55ae9edf485dd0dd869b77917603397",
+  "go2_b3/go2_b3/sim.py": "f0247be1432632880f8d080b0e0446bf2202268ad1a63b314c42b39db6ac953f",
+  "go2_b3/package.xml": "b3ccbb624823fa7804395e62170ce71026eb5e14c32efe1132dab206b1c799b4",
+  "go2_b3/setup.py": "234030152863ae4e2d40d5e8e4bb007757e06a672b0a64a2e24aba579b064497",
+  "requirements.txt": "a87c6042506caea69e8903bbde7043058d31e963d95d953482d965df10163f2f",
+  "tests/test_contracts.py": "e935669f265addda18fade34bdb8dac1d765ee707949b63b018de57499b41869",
+  "tests/validate_physics.py": "fce717034296227471cf37c2e3519fa700a90fa0f654021bba420016b1978e0a"
+}

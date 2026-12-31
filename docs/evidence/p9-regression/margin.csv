@@ -1,0 +1,2 @@
+case,category,mm,outcome,aligned,lifted,wrong_lift,vision_x_mm,vision_y_mm,actual_x_mm,actual_y_mm,truth_in_window,first_valid_s,stop_s,checks,height_m,seed,start_y_offset_m
+01-food-8,food,8,aligned and stopped,True,True,False,7.4,-0.04,7.83,-0.5,True,25.0,35.672,1,0.17742,41,-0.03

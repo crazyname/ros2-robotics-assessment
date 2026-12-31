@@ -1,0 +1,32 @@
+[INFO] [1797176128.700518021] [alignment]: searching entrance
+[INFO] [1797176136.129060876] [alignment]: target instrument ex=0.794 ey=-0.502
+[INFO] [1797176136.129345457] [alignment]: confirming lock
+[INFO] [1797176136.429098253] [alignment]: turning toward target
+[INFO] [1797176136.679084653] [alignment]: target instrument ex=0.809 ey=-0.445
+[INFO] [1797176137.229046170] [alignment]: target instrument ex=0.873 ey=-0.236
+[INFO] [1797176137.329099986] [alignment]: approaching target
+[INFO] [1797176137.779081067] [alignment]: target instrument ex=0.848 ey=-0.102
+[INFO] [1797176138.329056990] [alignment]: target instrument ex=0.769 ey=-0.038
+[INFO] [1797176138.879086430] [alignment]: target instrument ex=0.681 ey=-0.013
+[INFO] [1797176139.379125438] [alignment]: target instrument ex=0.610 ey=-0.005
+[INFO] [1797176139.929113442] [alignment]: target instrument ex=0.531 ey=-0.003
+[INFO] [1797176140.479089087] [alignment]: target instrument ex=0.439 ey=0.000
+[INFO] [1797176140.979078656] [alignment]: target instrument ex=0.369 ey=-0.000
+[INFO] [1797176141.479091362] [alignment]: target instrument ex=0.289 ey=-0.000
+[INFO] [1797176141.979072542] [alignment]: target instrument ex=0.219 ey=-0.000
+[INFO] [1797176142.529055855] [alignment]: target instrument ex=0.150 ey=-0.000
+[INFO] [1797176143.079123339] [alignment]: target instrument ex=0.103 ey=-0.000
+[INFO] [1797176143.629121250] [alignment]: target instrument ex=0.067 ey=-0.000
+[INFO] [1797176144.179064703] [alignment]: target instrument ex=0.046 ey=-0.001
+[INFO] [1797176144.729106628] [alignment]: target instrument ex=0.032 ey=-0.001
+[INFO] [1797176145.229106280] [alignment]: target instrument ex=0.023 ey=-0.000
+[INFO] [1797176145.779099911] [alignment]: target instrument ex=0.018 ey=0.001
+[INFO] [1797176146.279081320] [alignment]: target instrument ex=0.014 ey=0.001
+[INFO] [1797176146.829097652] [alignment]: target instrument ex=0.012 ey=0.002
+[INFO] [1797176147.329051007] [alignment]: target instrument ex=0.010 ey=0.002
+[INFO] [1797176147.379096294] [alignment]: verifying stopped pose
+[INFO] [1797176147.479073656] [alignment]: approaching target
+[INFO] [1797176147.629088278] [alignment]: verifying stopped pose
+[INFO] [1797176147.879086869] [alignment]: target instrument ex=0.010 ey=0.002
+[INFO] [1797176147.879487519] [alignment]: aligned and stopped
+[INFO] [1797176157.454854598] [rclcpp]: signal_handler(SIGINT/SIGTERM)

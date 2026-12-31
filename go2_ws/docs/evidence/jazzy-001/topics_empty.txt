@@ -1,0 +1,9 @@
+/clock
+/cmd_vel
+/go2/attached
+/go2/odom
+/go2/status
+/imu/data
+/joint_states
+/parameter_events
+/rosout

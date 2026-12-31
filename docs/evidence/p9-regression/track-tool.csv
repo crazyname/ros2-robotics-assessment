@@ -1,0 +1,2 @@
+case,category,mm,outcome,aligned,lifted,wrong_lift,vision_x_mm,vision_y_mm,actual_x_mm,actual_y_mm,truth_in_window,first_valid_s,stop_s,checks,height_m,seed,start_y_offset_m
+01-tool-10,tool,10,aligned and stopped,True,True,False,9.11,-0.58,7.19,-0.33,True,10.666,20.674,1,0.17833,41,-0.03

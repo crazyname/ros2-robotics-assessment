@@ -1,0 +1,513 @@
+{
+  "trial": "trial.JK0Wp62u",
+  "mission_exit": 0,
+  "failure": null,
+  "tape_capped": false,
+  "native_digest": "d13df09968bc6a9afe710294cc2c630bfa0cbf4c1f88d97a6d728d1add228a46",
+  "wall": {
+    "pairs": 28912,
+    "solved": 28810,
+    "scored": 28810,
+    "worst_solution_gap": {
+      "ms": 200.0,
+      "begin_ns": 9100000000,
+      "end_ns": 9300000000
+    },
+    "worst_scored_gap": {
+      "ms": 200.0,
+      "begin_ns": 9100000000,
+      "end_ns": 9300000000
+    },
+    "max_xy_mm": 1.5849409643146612,
+    "max_yaw_rad": 0.0009686575125440466,
+    "bounds_violations": 0,
+    "rejected": {
+      "no_exact_cloud": 1,
+      "no_exact_wheel": 101
+    },
+    "rejected_ns": {
+      "9200000000": "no_exact_cloud",
+      "14300000000": "no_exact_wheel",
+      "68800000000": "no_exact_wheel",
+      "103100000000": "no_exact_wheel",
+      "103300000000": "no_exact_wheel",
+      "126100000000": "no_exact_wheel",
+      "135300000000": "no_exact_wheel",
+      "136300000000": "no_exact_wheel",
+      "163400000000": "no_exact_wheel",
+      "210900000000": "no_exact_wheel",
+      "296900000000": "no_exact_wheel",
+      "308900000000": "no_exact_wheel",
+      "348300000000": "no_exact_wheel",
+      "409100000000": "no_exact_wheel",
+      "417200000000": "no_exact_wheel",
+      "420500000000": "no_exact_wheel",
+      "427700000000": "no_exact_wheel",
+      "455100000000": "no_exact_wheel",
+      "537900000000": "no_exact_wheel",
+      "553200000000": "no_exact_wheel",
+      "569000000000": "no_exact_wheel",
+      "572900000000": "no_exact_wheel",
+      "711200000000": "no_exact_wheel",
+      "725100000000": "no_exact_wheel",
+      "795400000000": "no_exact_wheel",
+      "807600000000": "no_exact_wheel",
+      "816400000000": "no_exact_wheel",
+      "825200000000": "no_exact_wheel",
+      "829500000000": "no_exact_wheel",
+      "877900000000": "no_exact_wheel",
+      "918300000000": "no_exact_wheel",
+      "956300000000": "no_exact_wheel",
+      "959100000000": "no_exact_wheel",
+      "963200000000": "no_exact_wheel",
+      "988000000000": "no_exact_wheel",
+      "1004400000000": "no_exact_wheel",
+      "1008200000000": "no_exact_wheel",
+      "1017100000000": "no_exact_wheel",
+      "1032300000000": "no_exact_wheel",
+      "1082500000000": "no_exact_wheel",
+      "1082700000000": "no_exact_wheel",
+      "1083000000000": "no_exact_wheel",
+      "1083400000000": "no_exact_wheel",
+      "1101900000000": "no_exact_wheel",
+      "1211700000000": "no_exact_wheel",
+      "1212700000000": "no_exact_wheel",
+      "1236100000000": "no_exact_wheel",
+      "1255100000000": "no_exact_wheel",
+      "1283000000000": "no_exact_wheel",
+      "1380700000000": "no_exact_wheel",
+      "1384500000000": "no_exact_wheel",
+      "1409900000000": "no_exact_wheel",
+      "1414400000000": "no_exact_wheel",
+      "1474700000000": "no_exact_wheel",
+      "1474900000000": "no_exact_wheel",
+      "1502200000000": "no_exact_wheel",
+      "1503100000000": "no_exact_wheel",
+      "1527400000000": "no_exact_wheel",
+      "1541900000000": "no_exact_wheel",
+      "1580400000000": "no_exact_wheel",
+      "1585000000000": "no_exact_wheel",
+      "1600600000000": "no_exact_wheel",
+      "1647500000000": "no_exact_wheel",
+      "1647800000000": "no_exact_wheel",
+      "1697700000000": "no_exact_wheel",
+      "1761300000000": "no_exact_wheel",
+      "1798900000000": "no_exact_wheel",
+      "1828900000000": "no_exact_wheel",
+      "1829100000000": "no_exact_wheel",
+      "1848400000000": "no_exact_wheel",
+      "1949600000000": "no_exact_wheel",
+      "1985300000000": "no_exact_wheel",
+      "2039000000000": "no_exact_wheel",
+      "2082500000000": "no_exact_wheel",
+      "2104300000000": "no_exact_wheel",
+      "2190300000000": "no_exact_wheel",
+      "2197000000000": "no_exact_wheel",
+      "2198300000000": "no_exact_wheel",
+      "2231000000000": "no_exact_wheel",
+      "2382600000000": "no_exact_wheel",
+      "2423100000000": "no_exact_wheel",
+      "2425300000000": "no_exact_wheel",
+      "2428400000000": "no_exact_wheel",
+      "2433500000000": "no_exact_wheel",
+      "2435400000000": "no_exact_wheel",
+      "2482500000000": "no_exact_wheel",
+      "2484300000000": "no_exact_wheel",
+      "2512200000000": "no_exact_wheel",
+      "2555800000000": "no_exact_wheel",
+      "2560200000000": "no_exact_wheel",
+      "2579200000000": "no_exact_wheel",
+      "2628500000000": "no_exact_wheel",
+      "2633000000000": "no_exact_wheel",
+      "2644900000000": "no_exact_wheel",
+      "2666900000000": "no_exact_wheel",
+      "2725600000000": "no_exact_wheel",
+      "2762900000000": "no_exact_wheel",
+      "2772600000000": "no_exact_wheel",
+      "2801000000000": "no_exact_wheel",
+      "2853100000000": "no_exact_wheel",
+      "2886200000000": "no_exact_wheel",
+      "2897500000000": "no_exact_wheel"
+    },
+    "missing_truth_bracket_ns": []
+  },
+  "nonzero": 26988,
+  "withdrawals": 3,
+  "recoveries": 3,
+  "max_command_sim_age_ms": 102.0,
+  "max_command_steady_age_ms": 116.034969,
+  "stale_commands": 0,
+  "native_samples": 4937,
+  "max_path_error_mm": 0.8111803583370645,
+  "outside_tube": 0,
+  "min_observed_m": 0.4660310466608522,
+  "navigation": true,
+  "goal_error_mm": 4.3121254825091,
+  "view": null,
+  "cargo": {
+    "cargo_0": {
+      "start": [
+        1.3,
+        1.5,
+        0.1009608
+      ],
+      "end": [
+        4.848760783700017,
+        1.3494052708680395,
+        0.099999770659657
+      ],
+      "max_rise_m": 0.07877787376631794,
+      "max_xy_m": 3.55612436341812,
+      "native_digest": "0a4b4b70cddc39716fd46b95890a19f9a53d302ff72ac7e8220e11e309973ed4"
+    },
+    "cargo_1": {
+      "start": [
+        1.3,
+        0.5,
+        0.1009608
+      ],
+      "end": [
+        4.848298841927008,
+        0.4493297248962615,
+        0.09999994084581025
+      ],
+      "max_rise_m": 0.07877794760012403,
+      "max_xy_m": 3.5528345065579177,
+      "native_digest": "7dbcec206d1b6f23d9c82051cfa4877c0ee35bdd954fbfafec2a4a89cf97874b"
+    },
+    "cargo_2": {
+      "start": [
+        1.3,
+        -0.5,
+        0.1009608
+      ],
+      "end": [
+        4.847479808634118,
+        -0.4504531968371887,
+        0.09999994096825397
+      ],
+      "max_rise_m": 0.07877783385395822,
+      "max_xy_m": 3.55199928478018,
+      "native_digest": "a92f979d46ea70460681c2a2be7a338c7bb587afe3e2978859478564b6249e43"
+    },
+    "cargo_3": {
+      "start": [
+        1.3,
+        -1.5,
+        0.1009608
+      ],
+      "end": [
+        4.847561190000483,
+        -1.3501916859506675,
+        0.09999977612992109
+      ],
+      "max_rise_m": 0.07877782718839545,
+      "max_xy_m": 3.5548930555778315,
+      "native_digest": "e41dce6405fe060bd538b820be6f253c17d66d26e87de2ae5a221ee77e037c95"
+    },
+    "cargo_4": {
+      "start": [
+        2.3,
+        1.5,
+        0.1009608
+      ],
+      "end": [
+        2.3,
+        1.5,
+        0.09999919264065589
+      ],
+      "max_rise_m": 0.0,
+      "max_xy_m": 0.0,
+      "native_digest": "b2b4949770c336b4acd6f4a4180795de0a83cb7f03e2398ea5c46881c6ddde6d"
+    },
+    "cargo_5": {
+      "start": [
+        2.3,
+        0.5,
+        0.1009608
+      ],
+      "end": [
+        2.3,
+        0.5,
+        0.09999919264065589
+      ],
+      "max_rise_m": 0.0,
+      "max_xy_m": 0.0,
+      "native_digest": "861f030c188dd01b981f616dfb13ff349c91f86fc45c0edf8fc9c18724022459"
+    },
+    "cargo_6": {
+      "start": [
+        2.3,
+        -0.5,
+        0.1009608
+      ],
+      "end": [
+        2.3,
+        -0.5,
+        0.09999919264065588
+      ],
+      "max_rise_m": 0.0,
+      "max_xy_m": 0.0,
+      "native_digest": "b967254ec0c0ac8399a06f8e4ad9a86e6cc1cf9c3ab8e30911908a738a98772a"
+    },
+    "cargo_7": {
+      "start": [
+        2.3,
+        -1.5,
+        0.1009608
+      ],
+      "end": [
+        2.3,
+        -1.5,
+        0.09999919264065589
+      ],
+      "max_rise_m": 0.0,
+      "max_xy_m": 0.0,
+      "native_digest": "e2f073ab001cd2e4ed9e6625acb1fcf977a45e17decc4227530465689c0ffa32"
+    }
+  },
+  "raised_models": [
+    "cargo_3"
+  ],
+  "delivery_all": {
+    "verified": true,
+    "failed": [],
+    "queue": [
+      "tool",
+      "instrument",
+      "food",
+      "medicine"
+    ],
+    "items": {
+      "tool": {
+        "model": "cargo_1",
+        "category": "tool",
+        "failed": [],
+        "held": {
+          "samples": 13160,
+          "start_ns": 149320000000,
+          "stop_ns": 412514000000,
+          "min_bottom_mm": 79.37333015662497,
+          "max_chassis_tilt_rad": 4.2096786157501414e-05,
+          "max_box_tilt_rad": 6.784895359218732e-05,
+          "max_relative_drift_mm": 0.37930117744538794,
+          "max_step_mm": 1.0800908392799338,
+          "rail": {
+            "chassis": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 2401,
+              "crossing_bracket_ns": [
+                294288000000,
+                294306000000
+              ],
+              "min_side_margin_mm": 95.90600410723948
+            },
+            "arm": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 1211,
+              "crossing_bracket_ns": [
+                276780000000,
+                276798000000
+              ],
+              "min_side_margin_mm": 444.9945056827595
+            },
+            "box": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 689,
+              "crossing_bracket_ns": [
+                271854000000,
+                271872000000
+              ],
+              "min_side_margin_mm": 399.982555484894
+            }
+          },
+          "min_rise_mm": 78.41526976577913
+        },
+        "placement": {
+          "samples": 124198,
+          "observed_ms": 2483936.0,
+          "min_zone_margin_mm": 48.08107971207284,
+          "max_floor_error_mm": 7.800356946269113e-05,
+          "max_corner_drift_mm": 0.0
+        },
+        "verified": true
+      },
+      "instrument": {
+        "model": "cargo_2",
+        "category": "instrument",
+        "failed": [],
+        "held": {
+          "samples": 13214,
+          "start_ns": 816154000000,
+          "stop_ns": 1080414000000,
+          "min_bottom_mm": 79.39789835502819,
+          "max_chassis_tilt_rad": 4.216525141882194e-05,
+          "max_box_tilt_rad": 6.791734257801087e-05,
+          "max_relative_drift_mm": 0.3541042789553105,
+          "max_step_mm": 1.0801004022673717,
+          "rail": {
+            "chassis": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 2417,
+              "crossing_bracket_ns": [
+                961884000000,
+                961902000000
+              ],
+              "min_side_margin_mm": 96.4707946575718
+            },
+            "arm": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 1211,
+              "crossing_bracket_ns": [
+                943982000000,
+                944000000000
+              ],
+              "min_side_margin_mm": 444.9930406395796
+            },
+            "box": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 690,
+              "crossing_bracket_ns": [
+                939146000000,
+                939164000000
+              ],
+              "min_side_margin_mm": 398.38700284068227
+            }
+          },
+          "min_rise_mm": 78.43982826368139
+        },
+        "placement": {
+          "samples": 90802,
+          "observed_ms": 1816020.0,
+          "min_zone_margin_mm": 47.357771269961184,
+          "max_floor_error_mm": 7.768859353210825e-05,
+          "max_corner_drift_mm": 0.0
+        },
+        "verified": true
+      },
+      "food": {
+        "model": "cargo_0",
+        "category": "food",
+        "failed": [],
+        "held": {
+          "samples": 22225,
+          "start_ns": 1519624000000,
+          "stop_ns": 1964110000000,
+          "min_bottom_mm": 79.3803274291118,
+          "max_chassis_tilt_rad": 4.2154846610695296e-05,
+          "max_box_tilt_rad": 6.790693601674036e-05,
+          "max_relative_drift_mm": 0.372086133475439,
+          "max_step_mm": 1.0799953395399315,
+          "rail": {
+            "chassis": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 2382,
+              "crossing_bracket_ns": [
+                1793632000000,
+                1793650000000
+              ],
+              "min_side_margin_mm": 96.97123583539819
+            },
+            "arm": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 1212,
+              "crossing_bracket_ns": [
+                1776136000000,
+                1776154000000
+              ],
+              "min_side_margin_mm": 444.01171300196404
+            },
+            "box": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 692,
+              "crossing_bracket_ns": [
+                1771262000000,
+                1771280000000
+              ],
+              "min_side_margin_mm": 398.20205041107346
+            }
+          },
+          "min_rise_mm": 78.4222664333963
+        },
+        "placement": {
+          "samples": 46618,
+          "observed_ms": 932338.0,
+          "min_zone_margin_mm": 48.617036355781266,
+          "max_floor_error_mm": 0.0004046633240777812,
+          "max_corner_drift_mm": 0.0
+        },
+        "verified": true
+      },
+      "medicine": {
+        "model": "cargo_3",
+        "category": "medicine",
+        "failed": [],
+        "held": {
+          "samples": 22254,
+          "start_ns": 2449754000000,
+          "stop_ns": 2894814000000,
+          "min_bottom_mm": 79.39788435665486,
+          "max_chassis_tilt_rad": 4.2165863302774754e-05,
+          "max_box_tilt_rad": 6.791746184341638e-05,
+          "max_relative_drift_mm": 0.3541125231734606,
+          "max_step_mm": 1.0799901619875594,
+          "rail": {
+            "chassis": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 2376,
+              "crossing_bracket_ns": [
+                2723990000000,
+                2724008000000
+              ],
+              "min_side_margin_mm": 97.29801862268623
+            },
+            "arm": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 1211,
+              "crossing_bracket_ns": [
+                2706494000000,
+                2706512000000
+              ],
+              "min_side_margin_mm": 443.900999065505
+            },
+            "box": {
+              "passed": true,
+              "crossings": 1,
+              "samples": 692,
+              "crossing_bracket_ns": [
+                2701652000000,
+                2701670000000
+              ],
+              "min_side_margin_mm": 398.90216259661304
+            }
+          },
+          "min_rise_mm": 78.43981483435712
+        },
+        "placement": {
+          "samples": 83,
+          "observed_ms": 1636.0,
+          "min_zone_margin_mm": 47.436970679033934,
+          "max_floor_error_mm": 0.00039539645379181256,
+          "max_corner_drift_mm": 0.0
+        },
+        "verified": true
+      }
+    },
+    "mission_start_sim_ns": 9200000000,
+    "last_release_sim_ns": 2897424000000,
+    "total_sim_elapsed_s": 2888.224,
+    "total_rail_crossings": 7,
+    "expected_rail_crossings": 7
+  }
+}

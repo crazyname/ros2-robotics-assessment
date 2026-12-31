@@ -1,0 +1,14 @@
+{
+  "settled_in_window": true,
+  "run": "755548451781",
+  "zero_stamp": 33.844,
+  "outcome": "aligned and stopped",
+  "class": "tool",
+  "goal": [
+    0.445,
+    0.0
+  ],
+  "tolerance": 0.01,
+  "x": 0.4541052260542989,
+  "y": -0.001804216800355557
+}

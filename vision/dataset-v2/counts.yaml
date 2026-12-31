@@ -1,0 +1,15 @@
+train:
+  food: 144
+  tool: 139
+  instrument: 134
+  medicine: 126
+val:
+  food: 63
+  tool: 69
+  instrument: 74
+  medicine: 76
+test:
+  food: 82
+  tool: 63
+  instrument: 64
+  medicine: 65

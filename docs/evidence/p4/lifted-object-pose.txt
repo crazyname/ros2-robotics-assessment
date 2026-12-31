@@ -1,0 +1,8 @@
+
+Requesting state for world [training_room]...
+
+Model: [142]
+  - Name: cargo_1
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [1.299760 0.500000 0.178374]
+    [0.000000 -0.000000 -0.000000]

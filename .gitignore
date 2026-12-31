@@ -1,0 +1,14 @@
+/build/
+/install/
+/log/
+/runs/
+__pycache__/
+*.pyc
+.venv/
+.agent-bridge/
+/vision/dataset*/**
+!/vision/dataset-v2/manifest.csv
+!/vision/dataset-v2/counts.yaml
+/vision/runs/*
+!/vision/runs/formal/
+/vision/*.pt

@@ -1,0 +1,5 @@
+# Install torch 2.8.0 and torchvision 0.23.0 from the matching PyTorch index first.
+# Keep NumPy 1.x so the Jazzy cv_bridge Python extension can be imported in the same venv.
+numpy==1.26.4
+opencv-python==4.11.0.86
+ultralytics==8.4.0

@@ -1,0 +1,13 @@
+{
+  "source_checkpoint_sha256": "01bb4f97dea9435b88f034781d60a32d7c81a0ab2e578b84bdd244093fa8e70d",
+  "release_checkpoint_sha256": "4fa268fa84f177c60aa47adce9bbee1e37855fec5d2565cfcc3a934288209743",
+  "sanitized_metadata_keys": [
+    "model",
+    "data",
+    "project",
+    "save_dir"
+  ],
+  "tensor_storage_entries_byte_identical": 712,
+  "other_zip_entries_byte_identical": true,
+  "pickle_opcodes_equal_except_four_metadata_values": true
+}

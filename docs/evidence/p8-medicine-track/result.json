@@ -1,0 +1,14 @@
+{
+  "settled_in_window": true,
+  "run": "916589736465",
+  "zero_stamp": 48.266,
+  "outcome": "aligned and stopped",
+  "class": "medicine",
+  "goal": [
+    0.445,
+    0.0
+  ],
+  "tolerance": 0.01,
+  "x": 0.4543278581652777,
+  "y": 5.4927989110720166e-06
+}

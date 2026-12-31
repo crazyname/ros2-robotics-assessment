@@ -1,0 +1,8 @@
+[INFO] [1797176377.905013840] [pickup]: approach action=4 trajectory_error=0
+[INFO] [1797176377.905845928] [pickup]: Trajectory and joint feedback confirmed: approach
+[INFO] [1797176378.958493758] [pickup]: contact action=4 trajectory_error=0
+[INFO] [1797176378.958811637] [pickup]: Trajectory and joint feedback confirmed: contact
+[INFO] [1797176378.969963100] [pickup]: Seal confirmed for this attempt
+[INFO] [1797176380.421114249] [pickup]: lift action=4 trajectory_error=0
+[INFO] [1797176380.421499175] [pickup]: Trajectory and joint feedback confirmed: lift
+[INFO] [1797176380.422047413] [pickup]: Seal retained at lift completion

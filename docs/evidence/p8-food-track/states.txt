@@ -1,0 +1,33 @@
+[INFO] [1797176503.971924735] [alignment]: searching entrance
+[INFO] [1797176512.521891495] [alignment]: stopping before sweep
+[INFO] [1797176512.631719398] [alignment]: scanning side aisle
+[INFO] [1797176517.453195801] [alignment]: side scan limit
+[INFO] [1797176517.578069928] [alignment]: searching side corridor
+[INFO] [1797176525.871851717] [alignment]: stopping before inward sweep
+[INFO] [1797176526.021849771] [alignment]: scanning side aisle
+[INFO] [1797176528.442281187] [alignment]: target food ex=0.768 ey=-0.473
+[INFO] [1797176528.442755241] [alignment]: confirming lock
+[INFO] [1797176528.792281069] [alignment]: turning toward target
+[INFO] [1797176528.992217063] [alignment]: target food ex=0.795 ey=-0.402
+[INFO] [1797176529.442245360] [alignment]: approaching target
+[INFO] [1797176529.492213159] [alignment]: target food ex=0.850 ey=-0.165
+[INFO] [1797176529.992232509] [alignment]: target food ex=0.795 ey=-0.073
+[INFO] [1797176530.492238393] [alignment]: target food ex=0.720 ey=-0.028
+[INFO] [1797176531.042267526] [alignment]: target food ex=0.642 ey=-0.009
+[INFO] [1797176531.542313064] [alignment]: target food ex=0.560 ey=-0.004
+[INFO] [1797176532.092287273] [alignment]: target food ex=0.479 ey=-0.003
+[INFO] [1797176532.592642145] [alignment]: target food ex=0.407 ey=-0.002
+[INFO] [1797176533.142246673] [alignment]: target food ex=0.316 ey=-0.001
+[INFO] [1797176533.692272052] [alignment]: target food ex=0.237 ey=-0.001
+[INFO] [1797176534.242261621] [alignment]: target food ex=0.163 ey=-0.000
+[INFO] [1797176534.742274322] [alignment]: target food ex=0.118 ey=-0.000
+[INFO] [1797176535.242269721] [alignment]: target food ex=0.080 ey=0.000
+[INFO] [1797176535.742264520] [alignment]: target food ex=0.055 ey=-0.000
+[INFO] [1797176536.292275872] [alignment]: target food ex=0.038 ey=-0.000
+[INFO] [1797176536.842271548] [alignment]: target food ex=0.026 ey=0.000
+[INFO] [1797176537.392337805] [alignment]: target food ex=0.018 ey=0.000
+[INFO] [1797176537.892237640] [alignment]: target food ex=0.013 ey=0.000
+[INFO] [1797176538.292268259] [alignment]: verifying stopped pose
+[INFO] [1797176538.392285820] [alignment]: target food ex=0.010 ey=0.000
+[INFO] [1797176538.592325444] [alignment]: aligned and stopped
+[INFO] [1797176548.024183268] [rclcpp]: signal_handler(SIGINT/SIGTERM)

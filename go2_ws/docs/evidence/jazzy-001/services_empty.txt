@@ -1,0 +1,10 @@
+/go2/release
+/go2/reset
+/go2/stand
+/go2_b3_sim/describe_parameters
+/go2_b3_sim/get_parameter_types
+/go2_b3_sim/get_parameters
+/go2_b3_sim/get_type_description
+/go2_b3_sim/list_parameters
+/go2_b3_sim/set_parameters
+/go2_b3_sim/set_parameters_atomically

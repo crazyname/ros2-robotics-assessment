@@ -1,0 +1,18 @@
+# Goal: ordered list of cargo categories (food, tool, instrument, medicine)
+string[] categories
+bool allow_partial_success
+---
+# Result
+bool success
+string[] delivered
+string[] failed
+string final_state
+string message
+float64 elapsed_s
+---
+# Feedback
+string current_category
+int32 item_index
+int32 total_items
+string phase
+float64 elapsed_s

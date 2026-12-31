@@ -1,0 +1,10 @@
+Training mobile manipulator simulation
+
+The four-wheel topology and inertial-modeling approach draw on Linorobot2
+(https://github.com/linorobot/linorobot2, Apache-2.0).
+The four-axis arm joint layout and dimensions reference the ROBOTIS
+OpenMANIPULATOR-X mechanical specifications
+(https://emanual.robotis.com/docs/en/platform/openmanipulator_x/overview/).
+
+The controller-manager timing patch is derived from ROS 2 control 4.50.0 (Apache-2.0). See https://github.com/ros-controls/ros2_control/tree/4.50.0
+The Go2 model and meshes retain the original Unitree copyright and BSD-3-Clause license under go2_ws/go2_b3/go2_b3/models/.

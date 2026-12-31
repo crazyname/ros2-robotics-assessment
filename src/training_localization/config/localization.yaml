@@ -1,0 +1,24 @@
+amcl:
+  ros__parameters:
+    global_frame_id: map
+    base_frame_id: base_footprint
+    odom_frame_id: odom
+    scan_topic: /training/lidar/walls
+    robot_model_type: nav2_amcl::DifferentialMotionModel
+    laser_model_type: likelihood_field
+    set_initial_pose: true
+    tf_broadcast: true
+    transform_tolerance: 0.2
+    # Jazzy tests abs(dx) > update_min_d. Force a fresh fix when stationary too.
+    update_min_d: -0.001
+    update_min_a: 0.01
+    resample_interval: 1
+    min_particles: 500
+    max_particles: 2000
+    max_beams: 120
+lidar_localization:
+  ros__parameters:
+    max_age_s: 0.50
+    max_xy_std_m: 0.20
+    max_yaw_std_rad: 0.25
+    min_wall_bins: 12

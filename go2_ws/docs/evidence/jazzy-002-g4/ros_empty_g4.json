@@ -1,0 +1,46 @@
+{
+  "scope": "ROS 2 Jazzy live graph smoke",
+  "mode": "empty",
+  "sim_time_before_reset_s": 20.27999999999964,
+  "forward_m": 0.6185478781335946,
+  "lateral_m": 0.008454766858725187,
+  "forward_metrics": {
+    "samples": 56,
+    "roll_rms_rad": 0.018158581000464358,
+    "pitch_rms_rad": 0.02341639183427023,
+    "max_abs_roll_pitch_rad": 0.044659153086402316,
+    "joint_tracking_rms_rad": 0.06943671227594182,
+    "height_mean_m": 0.2701414814535979
+  },
+  "left_rad": 1.6419663542482017,
+  "right_rad": -1.6761279665647482,
+  "stop_speed_mps": 8.955208399714981e-05,
+  "joint_feedback": 12,
+  "topics_verified": [
+    "/clock",
+    "/cmd_vel",
+    "/joint_states",
+    "/imu/data",
+    "/go2/odom",
+    "/go2/attached",
+    "/go2/status"
+  ],
+  "services_verified": [
+    "/go2/reset",
+    "/go2/stand",
+    "/go2/release"
+  ],
+  "release": null,
+  "pass": true,
+  "g4": {
+    "release_refused_when_disarmed_and_moving": true,
+    "expected_attachment": false,
+    "invalid_twists_rejected": [
+      "non_planar",
+      "non_finite"
+    ],
+    "watchdog_end_speed_mps": 0.00024802405623699695,
+    "forward_after_reset_m": 0.61088690701801,
+    "pass": true
+  }
+}

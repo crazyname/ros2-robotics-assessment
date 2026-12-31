@@ -1,0 +1,3 @@
+[INFO] [1797134809.928005986] [state_probe]: suction state: unknown
+[INFO] [1797134809.934566131] [state_probe]: suction state: unsealed
+[INFO] [1797134813.290057313] [rclcpp]: signal_handler(SIGINT/SIGTERM)

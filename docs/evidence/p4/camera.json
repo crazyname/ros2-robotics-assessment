@@ -1,0 +1,29 @@
+{
+  "clock_start": 11.426,
+  "clock_end": 11.626,
+  "width": 640,
+  "height": 360,
+  "rgb": "rgb8",
+  "depth": "32FC1",
+  "frames": [
+    "camera_optical_frame",
+    "camera_optical_frame",
+    "camera_optical_frame"
+  ],
+  "stamps": [
+    11.6,
+    11.6,
+    11.6
+  ],
+  "k": [
+    467.74270306499267,
+    0.0,
+    320.0,
+    0.0,
+    467.7427030649926,
+    180.0,
+    0.0,
+    0.0,
+    1.0
+  ]
+}

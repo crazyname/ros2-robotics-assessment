@@ -1,0 +1,7 @@
+target=medicine
+side_search=-1
+tolerance=0.01
+d5bc92d49e5f0753bd8984efd315e45cb1982d13b888606cec1f08ddc937d929  install/training_alignment/lib/training_alignment/align
+01bb4f97dea9435b88f034781d60a32d7c81a0ab2e578b84bdd244093fa8e70d  vision/runs/formal/fit/weights/best.pt
+confidence=0.3253253253253253
+tracking_confidence=0.07

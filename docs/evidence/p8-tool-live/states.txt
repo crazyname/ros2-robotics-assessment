@@ -1,0 +1,33 @@
+[INFO] [1797176349.599715500] [alignment]: searching entrance
+[INFO] [1797176356.399686982] [alignment]: target tool ex=0.796 ey=0.506
+[INFO] [1797176356.399883201] [alignment]: confirming lock
+[INFO] [1797176356.699797851] [alignment]: turning toward target
+[INFO] [1797176356.899704286] [alignment]: target tool ex=0.807 ey=0.458
+[INFO] [1797176357.449757457] [alignment]: target tool ex=0.872 ey=0.244
+[INFO] [1797176357.599711406] [alignment]: approaching target
+[INFO] [1797176358.099728594] [alignment]: target tool ex=0.851 ey=0.106
+[INFO] [1797176358.449700469] [alignment]: observation or odometry invalid
+[INFO] [1797176359.499687478] [alignment]: target tool ex=0.788 ey=0.039
+[INFO] [1797176359.500340645] [alignment]: confirming lock
+[INFO] [1797176359.649738147] [alignment]: approaching target
+[INFO] [1797176360.049709549] [alignment]: target tool ex=0.749 ey=0.026
+[INFO] [1797176360.599743236] [alignment]: target tool ex=0.669 ey=0.009
+[INFO] [1797176361.847686399] [alignment]: target tool ex=0.590 ey=0.004
+[INFO] [1797176362.397677263] [alignment]: target tool ex=0.511 ey=0.002
+[INFO] [1797176362.947675632] [alignment]: target tool ex=0.428 ey=-0.001
+[INFO] [1797176363.497686826] [alignment]: target tool ex=0.348 ey=-0.000
+[INFO] [1797176364.047683962] [alignment]: target tool ex=0.268 ey=-0.000
+[INFO] [1797176364.597694506] [alignment]: target tool ex=0.189 ey=-0.001
+[INFO] [1797176365.147644868] [alignment]: target tool ex=0.129 ey=-0.000
+[INFO] [1797176365.697716704] [alignment]: target tool ex=0.088 ey=0.000
+[INFO] [1797176366.197689053] [alignment]: target tool ex=0.061 ey=0.000
+[INFO] [1797176366.747763575] [alignment]: target tool ex=0.042 ey=0.000
+[INFO] [1797176367.297669701] [alignment]: target tool ex=0.029 ey=0.001
+[INFO] [1797176367.797697080] [alignment]: target tool ex=0.021 ey=-0.000
+[INFO] [1797176368.297664564] [alignment]: target tool ex=0.017 ey=-0.001
+[INFO] [1797176368.847688054] [alignment]: target tool ex=0.014 ey=-0.001
+[INFO] [1797176369.397727553] [alignment]: target tool ex=0.011 ey=-0.002
+[INFO] [1797176369.897643167] [alignment]: target tool ex=0.010 ey=-0.002
+[INFO] [1797176369.997685926] [alignment]: verifying stopped pose
+[INFO] [1797176370.297742805] [alignment]: aligned and stopped
+[INFO] [1797176380.802018891] [rclcpp]: signal_handler(SIGINT/SIGTERM)

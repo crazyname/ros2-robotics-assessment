@@ -1,0 +1,9 @@
+test_commands_and_reset (test_contracts.Go2Contracts.test_commands_and_reset) ... ok
+test_empty_release_refused (test_contracts.Go2Contracts.test_empty_release_refused) ... ok
+test_model_and_ik (test_contracts.Go2Contracts.test_model_and_ik) ... ok
+test_release_refuses_motion_or_disarmed (test_contracts.Go2Contracts.test_release_refuses_motion_or_disarmed) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.289s
+
+OK

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>training_alignment</name>
+  <version>0.1.0</version>
+  <description>Vision-based alignment and supervised stopping in the training field</description>
+  <maintainer email="training@example.org">Training maintainers</maintainer>
+  <license>Apache-2.0</license>
+  <license>AGPL-3.0-only</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>training_vision</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

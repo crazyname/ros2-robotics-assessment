@@ -1,0 +1,13 @@
+case,category,mm,outcome,aligned,lifted,wrong_lift,vision_x_mm,vision_y_mm,actual_x_mm,actual_y_mm,truth_in_window,first_valid_s,stop_s,checks,height_m
+01-instrument-20,instrument,20,controller switch timeout,False,False,False,,,,,,,,,
+02-tool-20,tool,20,Detector did not produce a usable observation and overlay,False,False,False,,,,,,,,0,
+03-tool-20,tool,20,aligned and stopped,True,True,False,19.11,-0.71,17.5,-0.85,True,17.266,27.102,1,0.17741
+04-instrument-10,instrument,10,aligned and stopped,True,True,False,9.68,2.03,-0.73,-2.67,True,7.8,19.908,1,0.17833
+05-instrument-10,instrument,10,aligned and stopped,True,True,False,9.9,2.04,-0.15,-2.49,True,8.0,20.428,2,0.17738
+06-instrument-10,instrument,10,aligned and stopped,True,True,False,9.82,1.94,0.04,-2.44,True,8.132,20.42,1,0.17845
+07-tool-10,tool,10,aligned and stopped,True,True,False,9.74,-2.02,-0.5,1.79,True,7.866,19.406,1,0.17828
+08-instrument-20,instrument,20,aligned and stopped,True,True,False,18.73,0.72,17.01,-0.03,True,8.132,18.872,1,0.17826
+09-tool-10,tool,10,aligned and stopped,True,True,False,9.07,-1.79,-1.12,1.97,True,7.866,19.69,1,0.17734
+10-tool-10,tool,10,aligned and stopped,True,True,False,9.72,-2.03,-0.53,1.8,True,7.932,20.086,2,0.17837
+11-instrument-20,instrument,20,aligned and stopped,True,True,False,18.66,0.76,16.72,-0.03,True,8.534,19.086,1,0.17813
+12-tool-20,tool,20,aligned and stopped,True,True,False,18.86,-0.78,16.98,-0.84,True,7.8,17.578,1,0.17731

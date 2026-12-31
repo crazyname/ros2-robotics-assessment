@@ -1,0 +1,63 @@
+{
+  "scope": "ROS 2 Jazzy live graph smoke",
+  "mode": "loaded",
+  "sim_time_before_reset_s": 23.519999999997843,
+  "forward_m": 0.6063237362763658,
+  "lateral_m": 0.023338856535041624,
+  "forward_metrics": {
+    "samples": 56,
+    "roll_rms_rad": 0.019084835381291233,
+    "pitch_rms_rad": 0.023963499504702907,
+    "max_abs_roll_pitch_rad": 0.049141088070075535,
+    "joint_tracking_rms_rad": 0.06920909501082498,
+    "height_mean_m": 0.26998097414658756
+  },
+  "left_rad": 1.6248278334210613,
+  "right_rad": -1.7058525262981725,
+  "stop_speed_mps": 6.416020686746773e-05,
+  "joint_feedback": 12,
+  "topics_verified": [
+    "/clock",
+    "/cmd_vel",
+    "/joint_states",
+    "/imu/data",
+    "/go2/odom",
+    "/go2/attached",
+    "/go2/status"
+  ],
+  "services_verified": [
+    "/go2/reset",
+    "/go2/stand",
+    "/go2/release"
+  ],
+  "release": {
+    "refused_when_disarmed": true,
+    "release_message": "released",
+    "max_clamped_payload_error_m": 0.00047177711210125877,
+    "pre_release_target_error_m": 0.03705819594319679,
+    "payload_rest_xyz": [
+      0.6762832797420414,
+      0.29624074219078006,
+      0.03489224460296847
+    ],
+    "target_center_xy": [
+      0.65,
+      0.27
+    ],
+    "target_radius_m": 0.15,
+    "landing_error_xy_m": 0.03714010426373876,
+    "attached_after_release": false
+  },
+  "pass": true,
+  "g4": {
+    "release_refused_when_disarmed_and_moving": true,
+    "expected_attachment": true,
+    "invalid_twists_rejected": [
+      "non_planar",
+      "non_finite"
+    ],
+    "watchdog_end_speed_mps": 0.0002273097565883753,
+    "forward_after_reset_m": 0.6104814684501076,
+    "pass": true
+  }
+}

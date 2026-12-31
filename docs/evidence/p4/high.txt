@@ -1,0 +1,3 @@
+[INFO] [1797156183.515759977] [pickup]: Trajectory and joint feedback confirmed: approach
+[ERROR] [1797156186.729771662] [pickup]: No new seal. Lift was skipped
+[ros2run]: Process exited with failure 1

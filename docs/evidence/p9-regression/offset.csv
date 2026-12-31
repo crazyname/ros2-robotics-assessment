@@ -1,0 +1,9 @@
+case,category,mm,outcome,aligned,lifted,wrong_lift,vision_x_mm,vision_y_mm,actual_x_mm,actual_y_mm,truth_in_window,first_valid_s,stop_s,checks,height_m,seed,start_y_offset_m
+01-instrument-10,instrument,10,Alignment did not reach a verified stopped pose,False,False,False,,,,,,24.2,,0,,41,0.03
+02-food-10,food,10,aligned and stopped,True,True,False,9.31,0.04,9.84,-0.53,True,31.868,41.942,1,0.17733,41,0.03
+03-medicine-10,medicine,10,aligned and stopped,True,True,False,9.2,0.07,9.53,-0.33,True,23.534,33.93,1,0.17838,41,-0.03
+04-medicine-10,medicine,10,aligned and stopped,True,True,False,9.23,-0.0,9.89,-0.35,True,25.4,35.426,1,0.17838,41,0.03
+05-instrument-10,instrument,10,aligned and stopped,True,True,False,9.58,1.85,-3.09,-3.53,True,8.334,20.096,1,0.17823,41,-0.03
+06-food-10,food,10,aligned and stopped,True,True,False,9.44,-0.05,10.05,-0.51,False,25.0,35.206,1,0.17872,41,-0.03
+07-tool-10,tool,10,aligned and stopped,True,True,False,9.44,-1.88,-3.19,2.71,True,8.066,19.81,1,0.17833,41,0.03
+08-tool-10,tool,10,Alignment did not reach a verified stopped pose,False,False,False,,,,,,11.332,,0,,41,-0.03

@@ -1,0 +1,33 @@
+[INFO] [1797176514.317077378] [alignment]: searching entrance
+[INFO] [1797176522.810362794] [alignment]: stopping before sweep
+[INFO] [1797176522.967147847] [alignment]: scanning side aisle
+[INFO] [1797176528.687457789] [alignment]: side scan limit
+[INFO] [1797176528.787464296] [alignment]: searching side corridor
+[INFO] [1797176537.087438145] [alignment]: stopping before inward sweep
+[INFO] [1797176537.187495926] [alignment]: scanning side aisle
+[INFO] [1797176538.687466897] [alignment]: target medicine ex=0.764 ey=0.484
+[INFO] [1797176538.687809205] [alignment]: confirming lock
+[INFO] [1797176539.037466706] [alignment]: turning toward target
+[INFO] [1797176539.237452379] [alignment]: target medicine ex=0.789 ey=0.419
+[INFO] [1797176539.737520900] [alignment]: target medicine ex=0.846 ey=0.186
+[INFO] [1797176539.737809178] [alignment]: approaching target
+[INFO] [1797176540.287471911] [alignment]: target medicine ex=0.794 ey=0.067
+[INFO] [1797176540.787488693] [alignment]: target medicine ex=0.726 ey=0.031
+[INFO] [1797176541.337514575] [alignment]: target medicine ex=0.636 ey=0.012
+[INFO] [1797176541.837474544] [alignment]: target medicine ex=0.566 ey=0.006
+[INFO] [1797176542.387458249] [alignment]: target medicine ex=0.477 ey=0.000
+[INFO] [1797176542.887433462] [alignment]: target medicine ex=0.403 ey=0.002
+[INFO] [1797176543.387472207] [alignment]: target medicine ex=0.323 ey=0.001
+[INFO] [1797176543.937468144] [alignment]: target medicine ex=0.243 ey=0.000
+[INFO] [1797176544.487566038] [alignment]: target medicine ex=0.168 ey=0.000
+[INFO] [1797176544.987565829] [alignment]: target medicine ex=0.121 ey=0.000
+[INFO] [1797176545.537469222] [alignment]: target medicine ex=0.079 ey=-0.000
+[INFO] [1797176546.037450976] [alignment]: target medicine ex=0.057 ey=-0.000
+[INFO] [1797176546.537414102] [alignment]: target medicine ex=0.039 ey=-0.000
+[INFO] [1797176547.087480125] [alignment]: target medicine ex=0.027 ey=-0.000
+[INFO] [1797176547.587447945] [alignment]: target medicine ex=0.020 ey=-0.000
+[INFO] [1797176548.137446766] [alignment]: target medicine ex=0.013 ey=-0.000
+[INFO] [1797176548.637421055] [alignment]: verifying stopped pose
+[INFO] [1797176548.687447070] [alignment]: target medicine ex=0.010 ey=-0.000
+[INFO] [1797176548.887492862] [alignment]: aligned and stopped
+[INFO] [1797176558.540932463] [rclcpp]: signal_handler(SIGINT/SIGTERM)
