@@ -519,17 +519,26 @@ class Detector(Node):
                     depth_ns=self.stamp_ns(depth), info_ns=self.stamp_ns(info),
                     k=intrinsics), separators=(',', ':'), allow_nan=False))
                 self.rgbd_profile_logged = True
-            future = self.worker.submit(self.infer, rgb_array)
+            # Snapshot the tracked class on the ROS thread. Initial acquisition
+            # still uses the normal scale exclusively.
+            retry_class = self.target_class if self.previous is not None else None
+            future = self.worker.submit(self.infer, rgb_array, retry_class)
             self.result = (rgb, depth, info, received, stamped_tf, future)
             if self.optical_wake is not None:
                 future.add_done_callback(self.wake_optical)
         except (TransformException, ValueError) as error:
             self.publisher.publish(self.observation(stamp, Target.FAULT, str(error)))
 
-    def infer(self, image):
+    def infer(self, image, retry_class=None):
         result = self.model.predict(
             image, device=self.device, imgsz=640, conf=self.track_conf, verbose=False,
         )[0]
+        # Retry only this RGB frame. Keep the original stamp and all gates.
+        if retry_class and not any(CLASSES[int(i)] == retry_class
+                                   for i in result.boxes.cls.cpu().numpy()):
+            result = self.model.predict(
+                image, device=self.device, imgsz=800, conf=self.track_conf, verbose=False,
+            )[0]
         return image.copy(), [
             (row[:4], float(row[4]), int(row[5]))
             for row in result.boxes.data.cpu().numpy()

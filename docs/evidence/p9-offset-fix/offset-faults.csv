@@ -1,0 +1,7 @@
+fault,stop_from_first_sample_s,stopped_samples
+image,0.4,18
+depth_image,0.4,18
+missing_tf,0.05,25
+stale,0.064,24
+odom,0.45,17
+duplicate,0.45,17

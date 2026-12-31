@@ -1,0 +1,9 @@
+case,category,mm,outcome,aligned,lifted,wrong_lift,vision_x_mm,vision_y_mm,actual_x_mm,actual_y_mm,truth_in_window,first_valid_s,stop_s,checks,height_m,seed,start_y_offset_m
+01-instrument-10,instrument,10,aligned and stopped,True,True,False,9.47,0.5,7.88,-0.45,True,16.932,27.18,1,0.17838,41,0.03
+02-food-10,food,10,aligned and stopped,True,True,False,8.29,-0.11,8.62,-0.52,True,25.2,35.406,1,0.17736,41,0.03
+03-medicine-10,medicine,10,aligned and stopped,True,True,False,8.19,0.09,8.51,-0.31,True,24.8,35.1,1,0.17823,41,-0.03
+04-medicine-10,medicine,10,aligned and stopped,True,True,False,8.13,-0.01,8.93,-0.41,True,26.468,37.048,1,0.17803,41,0.03
+05-instrument-10,instrument,10,aligned and stopped,True,True,False,9.6,2.08,-4.12,-3.77,True,7.734,19.74,1,0.17833,41,-0.03
+06-food-10,food,10,aligned and stopped,True,True,False,8.27,0.0,8.91,-0.5,True,24.332,34.888,1,0.17763,41,-0.03
+07-tool-10,tool,10,aligned and stopped,True,True,False,9.51,-1.92,-3.06,2.69,True,7.866,19.556,1,0.1782,41,0.03
+08-tool-10,tool,10,aligned and stopped,True,True,False,9.39,-0.84,6.81,-0.3,True,9.334,19.674,1,0.17811,41,-0.03

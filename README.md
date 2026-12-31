@@ -43,7 +43,7 @@ source install/local_setup.bash
 | 自主搬运 | 默认场地四件连续送达，独立审计 4/4 件、7/7 次通道通过，仿真时间 2080.622 s；[独立审计结果](docs/validation/b2-p3-ab/deliver-all-p3-s7-g100.json)，完整录像待补 |
 | Go2 | [空载运动](go2_ws/docs/evidence/jazzy-001/b3_1_empty_motion.mp4)、[带载释放](go2_ws/docs/evidence/jazzy-001/b3_2_loaded_carry_release.mp4) |
 
-视觉稳定版本历史默认场景 12/12 完成对准并吸取，偏移场景 6/8 完成；冻结测试集 mAP50 为 0.907、mAP50–95 为 0.887。训练数据清单、配置、曲线及权重分别见 [manifest.csv](vision/dataset-v2/manifest.csv)、[args.yaml](vision/runs/formal/fit/args.yaml)、[results.csv](vision/runs/formal/fit/results.csv) 和 [best.pt](vision/runs/formal/fit/weights/best.pt)。图像与完整标签集由采集脚本生成，重新采集不保证与历史图像完全相同。
+最新一轮仿真回归：默认场景 **12/12**、偏移场景 **8/8** 完成正确抓取且两轴真实位置误差均在 10 mm 内；20 次均无误抓。默认与偏移两组故障停机检查共 12/12 通过。历史偏移场景为 6/8 完成、5/8 严格真值合格；两次历史失败案例已按同一基线模型复现并在修复后通过（2/2）。历史归档的模型哈希不同，不能视为整组严格同模型对照；最新全量回归只完成一轮，尚无多轮统计。详见 [偏移复测报告与 CSV](docs/evidence/p9-offset-fix/README.md)。冻结测试集历史 mAP50 为 0.907、mAP50–95 为 0.887。训练数据清单、配置、曲线及权重分别见 [manifest.csv](vision/dataset-v2/manifest.csv)、[args.yaml](vision/runs/formal/fit/args.yaml)、[results.csv](vision/runs/formal/fit/results.csv) 和 [best.pt](vision/runs/formal/fit/weights/best.pt)。图像与完整标签集由采集脚本生成，重新采集不保证与历史图像完全相同。
 
 以上为归档仿真结果，不是实机指标或新机器上的保证。自主搬运时间采用仿真时钟。未通过验收的实验方案未纳入默认运行路径。
 

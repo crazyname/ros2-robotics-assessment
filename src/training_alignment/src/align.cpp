@@ -310,7 +310,10 @@ private:
       }
       return;
     }
-    if (std::abs(ex) <= tolerance_ && std::abs(ey) <= tolerance_) {
+    // Side approaches slightly underestimate remaining range. Reserve up to
+    // 1 mm on approach only, without changing the overshoot or lateral limits.
+    const double approach_limit = side_ ? tolerance_ - std::min(0.001, 0.1*tolerance_) : tolerance_;
+    if (ex >= -tolerance_ && ex <= approach_limit && std::abs(ey) <= tolerance_) {
       command(0, 0, "verifying stopped pose");
       if (!stopped()) {
         good_frames_ = 0;
@@ -326,7 +329,7 @@ private:
     }
     const double angle = std::atan2(ey, x);
     const double angular = std::clamp(1.8*angle, -0.40, 0.40);
-    if (std::abs(angle) > 0.16 || ex <= tolerance_) {
+    if (std::abs(angle) > 0.16 || ex <= approach_limit) {
       command(0, angular, "turning toward target");
       return;
     }
